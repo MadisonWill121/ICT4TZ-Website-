@@ -480,15 +480,15 @@ body.dark-theme #about h2 {
 }
 
 /* Grid layout */
-.project-grid {
+.schools-grid {
   display: grid;
   gap: 2rem;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   margin-top: 2rem;
 }
 
 /* Project cards */
-.project-grid .card {
+.schools-grid .card {
   background: var(--bg);
   padding: 2rem;
   border-radius: 12px;
@@ -497,13 +497,13 @@ body.dark-theme #about h2 {
   text-align: left;
 }
 
-.project-grid .card:hover {
+.schools-grid .card:hover {
   transform: translateY(-6px);
   box-shadow: 0 8px 20px rgba(0,0,0,0.2);
 }
 
 /* Card headings */
-.project-grid .card h3 {
+.schools-grid .card h3 {
   font-size: 1.4rem;
   font-weight: 600;
   color: var(--primary);
@@ -511,7 +511,7 @@ body.dark-theme #about h2 {
   position: relative;
 }
 
-.project-grid .card h3::after {
+.schools-grid .card h3::after {
   content: "";
   display: block;
   width: 40px;
@@ -522,7 +522,7 @@ body.dark-theme #about h2 {
 }
 
 /* Card text */
-.project-grid .card p {
+.schools-grid .card p {
   font-size: 1rem;
   line-height: 1.7;
   color: var(--text);
@@ -534,11 +534,11 @@ body.dark-theme #projects h2 {
   text-shadow: 0 2px 6px rgba(0,0,0,0.4);
 }
 
-body.dark-theme .project-grid .card {
+body.dark-theme .schools-grid .card {
   background: #1e1e1e;
 }
 
-body.dark-theme .project-grid .card h3 {
+body.dark-theme .schools-grid .card h3 {
   color: var(--accent);
   text-shadow: 0 2px 6px rgba(0,0,0,0.4);
 }
@@ -1238,7 +1238,7 @@ body.dark-theme #contact-form textarea {
 footer {
   background: var(--primary);
   color: var(--primary-text);
-  padding: 3rem 2rem 1.5rem;
+  
 }
 
 .footer-content {
@@ -1384,4 +1384,39 @@ body.dark-theme .company-dropdown a {
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(-6px); }
   to   { opacity: 1; transform: translateY(0); }
+}
+
+.login-layout {
+  display: flex;
+  width: 100%;
+  height: 100vh; /* optional */
+}
+
+.instructions {
+  width: 35%; /* adjust as needed */
+}
+
+.login-window {
+  width: 65%; /* adjust as needed */
+}
+
+.login-window iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+@media (max-width: 768px) {
+  .login-layout {
+    flex-direction: column;
+  }
+
+  .instructions,
+  .login-window {
+    width: 100%;
+  }
+
+  .login-window {
+    height: 70vh;
+  }
 }
