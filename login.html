@@ -32,7 +32,7 @@
 </head>
 
 
-
+<body>
   <!-- Navbar -->
   <header>
     <nav class="navbar">
@@ -50,10 +50,12 @@
           </ul>
         </li>
         <li class="dropdown">
-          <a href="#">Projects ▾</a>
+          <a href="#">Activities ▾</a>
           <ul class="dropdown-menu">
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#stats">Impact</a></li>
+            <li><a href="#projects">Computer Supply and Maintenance</a></li>
+            <li><a href="#internet">Internet Infrastructure</a></li>
+            <li><a href="#power">Power work</a></li>
+            <li><a href="#software instruction">Software Instruction</a></li>
           </ul>
         </li>
         <li><a href="contact.html">Contact</a></li>
@@ -66,21 +68,74 @@
     </nav>
   </header>
   
-<body>
+
   <div class="login-layout">
+  
+      <div class="instructions">
+        <h2>Log In Instructions for Teachers</h2>
+        <ol>
+          <li>Go to the login page by clicking the "Log In" link in the navigation menu or the "Open Login Portal" button below.</li>
+          <li>Enter your username</li>
+          <li>Click the Enter key, or the "Next" button to continue.</li>
+          <li>Enter your password.</li>
+          <li>Click the Enter key, or the "Log In" button to access your account.</li>
+        </ol>
+        <a href="https://ict4tz.or.tz:8082/"  class="btn btn-login">
+        Open Login Portal
+      </a>
+      </div>
 
-    <div class="instructions">
-      <!-- Your instructions here -->
-      <h2>Log In Instructions for Teachers</h2>
-      <p>INSERT THE INSTRUCTIONS HERE BLAH BLAH </p>
-    </div>
-    <div>
-      <h2>Log In Instructions for Students</h2>
-      <p>INSERT THE INSTRUCTIONS HERE BLAH BLAH </p>
-    </div>
-    <div class="login-window">
-      <iframe src="https://10.1.1.200:8082"></iframe>
-    </div>
+  
+/*for the students, they use the general accounts. */
 
+
+      <div class="instructions">
+        <h2>Log In Instructions for Students</h2>
+        <ol>
+          <li>Go to the login page by clicking the "Log In" link in the navigation menu or the "Open Login Portal" button below.</li>
+          <li>Enter your username</li>
+          <li>Click the Enter key, or the "Next" button to continue.</li>
+          <li>Enter your password.</li>
+          <li>Click the Enter key, or the "Log In" button to access your account.</li>
+        </ol>
+        <a href="https://ict4tz.or.tz:8082/" class="btn btn-login">
+        Open Login Portal
+        </a>
+      </div>
   </div>
+  
+
+
+  
+ 
+
+
+
+<!-- Footer -->
+  <footer>
+    <div class="footer-bottom" id="footerBottom">
+      <p>&copy; 2011 - <span id="year"></span> ICT4TZ. All rights reserved.</p>
+
+      <p>
+        Website developed by
+        <span class="company" id="company">
+          <strong>OMUCRAFT <i class="fas fa-caret-down" id="caret"></i></strong>
+        </span>
+      </p>
+
+      <!-- Dropdown sits in normal flow so footer background grows -->
+      <div class="company-dropdown" id="companyDropdown">
+        <a href="https://wa.me/255747455269" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="mailto:info@omucraft.com">
+          <i class="fas fa-envelope"></i> Email
+        </a>
+        <a href="https://omucraft.com" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-globe"></i> Website
+        </a>
+      </div>
+    </div>
+  </footer>
 </body>
+</html>

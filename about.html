@@ -51,10 +51,12 @@
           </ul>
         </li>
         <li class="dropdown">
-          <a href="#">Projects ▾</a>
+          <a href="#">Activities ▾</a>
           <ul class="dropdown-menu">
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#stats">Impact</a></li>
+            <li><a href="#projects">Computer Supply and Maintenance</a></li>
+            <li><a href="#internet">Internet Infrastructure</a></li>
+            <li><a href="#power">Power work</a></li>
+            <li><a href="#software instruction">Software Instruction</a></li>
           </ul>
         </li>
         <li><a href="contact.html">Contact</a></li>
@@ -70,16 +72,18 @@
 
 <!-- About -->
     <section id="about" class="section">
-      <h2>About Us</h2>
+      <h2>Our history [WORKING TITLE]</h2>
       <p>
-        ICT4TZ is an initiative supported by Michigan State University, committed to using the power of technology to
-        advance sustainable development in primary and secondary schools across Tanzania. We believe that digital
-        skills, innovation, and access to ICT solutions are essential pillars for expanding opportunities in education.
-        By providing students and teachers with modern tools and knowledge, ICT4TZ is shaping a future where technology
-        connects communities, accelerates progress, and brings positive transformation to both educational and
-        developmental sectors.
+       PARAGRAPH ABOUT THE HISTORY OF ICT4TZ. This is a placeholder text that will be replaced with the actual content about the history of ICT4TZ. 
       </p>
     </section>
+    <section id='about' class='section'>
+      <h2>MSU Study Abroad Program </h2>
+      <p>
+        PARAGRAPH ABOUT THE MSU STUDY ABROAD PROGRAM. This is a placeholder text that will be replaced with the actual content about the MSU Study Abroad Program.
+      </p>
+    </section>
+
 
         <!-- Team -->
     <section id="team" class="section">
@@ -87,11 +91,11 @@
       <div class="team-grid">
         <div class="team-member"><img src="#" alt="Jane">
           <h3>Eric Goodman</h3>
-          <p>Prof</p>
+          <p>Michigan State University Professor</p>
         </div>
         <div class="team-member"><img src="#" alt="John">
           <h3>Jennifer Olson</h3>
-          <p>Prof</p>
+          <p>Michigan State University Professor</p>
         </div>
         <div class="team-member"><img src="#" alt="Jane">
           <h3>Alex Rutatinisibwa</h3>
@@ -101,67 +105,35 @@
           <h3>James Kanuth</h3>
           <p>Tech Support & Trainer</p>
         </div>
+        <div class="team-member"><img src="#" alt="Jane">
+          <h3>MSU Students</h3>
+          <p>Study Abroad Participants & Technicians</p>
+        </div>
       </div>
     </section>
 
     <!-- Stats -->
     <section id="stats" class="section">
-      <h2>Our Impact</h2>
+      <h2>School Leaders</h2>
       <div class="stats-grid">
-        <div class="stat"><span class="counter" data-target="2500">0</span>
-          <p>Students & Teachers Trained</p>
+        <div class="stat">
+          <h3>Teacher name</h3>
+          <p>Description, school</p>
         </div>
-        <div class="stat"><span class="counter" data-target="4">0</span>
-          <p>Projects Completed</p>
+        <div class="stat">
+          <h3>Teacher name</h3>
+          <p>Description, school</p>
         </div>
-        <div class="stat"><span class="counter" data-target="5">0</span>
-          <p>Schools Empowered</p>
+         <div class="stat">
+          <h3>Teacher name</h3>
+          <p>Description, school</p>
         </div>
       </div>
     </section>
 
 <!-- Footer -->
   <footer>
-    <div class="footer-content">
-      <!-- Company Info -->
-      <div class="footer-section about">
-        <h3>ICT4TZ</h3>
-        <p>Where Technology Meets Learning</p>
-      </div>
-
-      <!-- Quick Links -->
-      <div class="footer-section links">
-        <h4>Quick Links</h4>
-        <ul>
-          <li><a href="#about">About Us</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-
-      <!-- Contact Info -->
-      <div class="footer-section contact">
-        <h4>Contact</h4>
-        <ul>
-          <li>Email: <a href="mailto:info@ict4tz.or.tz">info@ict4tz.or.tz</a></li>
-          <li>Phone: +255 747 455 269</li>
-          <li>Address: Arusha, Tanzania</li>
-        </ul>
-      </div>
-
-      <!-- Social Media -->
-      <div class="footer-section social">
-        <h4>Follow Us</h4>
-        <div class="social-media">
-          <a href="#"><i class="fab fa-facebook"></i></a>
-          <a href="#"><i class="fab fa-twitter"></i></a>
-          <a href="#"><i class="fab fa-linkedin"></i></a>
-          <a href="#"><i class="fab fa-instagram"></i></a>
-        </div>
-      </div>
-    </div>
-
+    
     <div class="footer-bottom" id="footerBottom">
       <p>&copy; 2011 - <span id="year"></span> ICT4TZ. All rights reserved.</p>
 
@@ -187,4 +159,28 @@
     </div>
   </footer>
 
-    
+  
+  <script>
+    // Auto year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const company = document.getElementById("company");
+    const dropdown = document.getElementById("companyDropdown");
+    const caret = document.getElementById("caret");
+
+    // Toggle dropdown on click
+    company.addEventListener("click", (e) => {
+      e.stopPropagation();
+      dropdown.classList.toggle("open");
+      caret.classList.toggle("rotated");
+    });
+
+    // Close dropdown if clicking outside
+    document.addEventListener("click", () => {
+      dropdown.classList.remove("open");
+      caret.classList.remove("rotated");
+    });
+
+    // Prevent closing when clicking inside dropdown
+    dropdown.addEventListener("click", (e) => e.stopPropagation());
+  </script>
